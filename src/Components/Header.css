@@ -1,0 +1,46 @@
+body{
+    padding: 0;
+    margin: 0;
+    width: auto;
+}
+.header{
+    display: flex;
+    background-color: lightgrey;
+    justify-content: space-between;
+    padding: 20px;
+    border: 2px solid black;
+    padding-right: 50px;
+}
+
+.nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    width: 600px;
+    padding: 20px;
+    list-style: none;
+    font-size: 20px;
+    gap: 5px;
+}
+.nav li{
+    font-weight: bold;
+    width: 65px;
+    padding-right: 15px;
+}
+.pages{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.textbar{
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+.list ul{
+     display: flex;
+    justify-content: space-evenly;
+    list-style: none;   
+    justify-content:center;
+    gap: 20px;
+    
+}
